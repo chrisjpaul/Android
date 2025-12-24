@@ -1,0 +1,30 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/community_nav"
+        android:icon="@drawable/community_nav_icon"
+        android:title="COMMUNITY"
+        android:checked="true"
+        android:color="@color/white" />
+    <item
+        android:id="@+id/donate_nav"
+        android:icon="@drawable/donate_nav_icon"
+        android:title="CAMPAIGNS"
+        android:color="@color/white" />
+    <item
+        android:id="@+id/posts_nav"
+        android:icon="@drawable/post_nav_icon"
+        android:title="POSTS"
+        android:color="@color/white" />
+    <item
+        android:id="@+id/profile_nav"
+        android:icon="@drawable/profile_nav_ion"
+        android:title="USER"
+        android:color="@color/white" />
+
+
+
+
+
+
+</menu>

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".campaign.AddCampActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/backBtn"
+            android:layout_width="@dimen/dp_40"
+android:layout_marginStart="@dimen/dp_10"
+            android:layout_height="@dimen/dp_40"
+            android:layout_marginTop="@dimen/dp_10"
+            android:src="@drawable/back_icon"
+            android:visibility="visible" />
+
+        <TextView
+            android:textStyle="bold"
+            android:layout_marginTop="@dimen/dp_5"
+            android:layout_marginStart="@dimen/dp_10"
+            android:textSize="@dimen/sp_22"
+            android:textColor="@color/main_color"
+            android:text="@string/fill_your_detail_for_ncampaign"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+        </TextView>
+
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/add_campaign_border"
+            android:layout_marginTop="@dimen/dp_20"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <LinearLayout
+                    android:layout_margin="@dimen/dp_5"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+
+                    <TextView
+                        android:layout_marginTop="@dimen/dp_20"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:textSize="@dimen/sp_16"
+                        android:text="Title"
+                        android:textColor="@color/black"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <EditText
+                        android:id="@+id/edtTitle"
+                        android:singleLine="true"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:layout_marginEnd="@dimen/dp_20">
+
+                    </EditText>
+
+
+                    <TextView
+                        android:layout_marginTop="@dimen/dp_20"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:textSize="@dimen/sp_16"
+                        android:text="Description"
+                        android:textColor="@color/black"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+                    <EditText
+                        android:id="@+id/edtDesc"
+                        android:maxLines="4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:layout_marginEnd="@dimen/dp_20">
+
+                    </EditText>
+
+
+                    <RelativeLayout
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <EditText
+                            android:editable="false"
+                            android:focusable="false"
+                            android:text="Upload an Image"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/sp_16"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_50"
+                            android:layout_marginStart="@dimen/dp_20"
+                            android:layout_marginEnd="@dimen/dp_20">
+
+                        </EditText>
+
+
+                        <ImageView
+                            android:id="@+id/uploadDoc"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="@dimen/dp_30"
+                            android:background="@drawable/upload_img_icon"
+                            android:layout_alignParentEnd="true"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                        </ImageView>
+                    </RelativeLayout>
+
+                    <ImageView
+                        android:visibility="gone"
+                        android:id="@+id/uploadImage"
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:layout_marginEnd="@dimen/dp_20"
+                        android:layout_width="@dimen/dp_100"
+                        android:layout_height="@dimen/dp_100">
+
+                    </ImageView>
+
+                    <RelativeLayout
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <Spinner
+                            android:id="@+id/spinType"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_50"
+                            android:entries="@array/camp_type"
+
+                            android:layout_marginStart="@dimen/dp_17"
+                            android:layout_marginEnd="@dimen/dp_20"/>
+                        <EditText
+                            android:visibility="gone"
+                            android:text="Donation for Myself"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/sp_16"
+                            android:textStyle="bold"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_50"
+                            android:layout_marginStart="@dimen/dp_20"
+                            android:layout_marginEnd="@dimen/dp_20">
+
+                        </EditText>
+
+
+                        <View
+                            android:layout_marginStart="@dimen/dp_20"
+                            android:layout_marginEnd="@dimen/dp_20"
+                            android:layout_below="@+id/spinType"
+                            android:background="@color/black"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp">
+
+                        </View>
+                        <ImageView
+                            android:visibility="gone"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="@dimen/dp_30"
+                            android:background="@drawable/down_arrow"
+                            android:layout_alignParentEnd="true"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                        </ImageView>
+                    </RelativeLayout>
+
+
+                    <TextView
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:textSize="@dimen/sp_16"
+                        android:text="Amount"
+                        android:textColor="@color/black"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <EditText
+                        android:id="@+id/edtAmt"
+                        android:singleLine="true"
+                        android:inputType="number"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:layout_marginEnd="@dimen/dp_20">
+
+                    </EditText>
+
+
+
+                    <TextView
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:textSize="@dimen/sp_16"
+                        android:text="Address"
+                        android:textColor="@color/black"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                    </TextView>
+
+
+                    <EditText
+                        android:id="@+id/edtAddress"
+                        android:singleLine="true"
+                        android:editable="false"
+                        android:focusable="false"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/dp_20"
+                        android:layout_marginEnd="@dimen/dp_20">
+
+                    </EditText>
+
+
+                    <RelativeLayout
+                        android:layout_marginTop="@dimen/dp_30"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <EditText
+                            android:editable="false"
+                            android:focusable="false"
+                            android:text="End Date"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/sp_16"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/dp_50"
+                            android:layout_marginStart="@dimen/dp_20"
+                            android:layout_marginEnd="@dimen/dp_20">
+
+                        </EditText>
+
+
+                        <TextView
+                            android:id="@+id/txtDate"
+                            android:text="MM/DD/YEAR"
+                            android:textColor="@color/black"
+                            android:textSize="@dimen/sp_14"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="@dimen/dp_30"
+                            android:layout_alignParentEnd="true"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content">
+
+                        </TextView>
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/txtSave"
+                        android:background="@drawable/button_bg"
+                        android:layout_marginTop="@dimen/dp_20"
+                        android:layout_marginStart="@dimen/dp_50"
+                        android:layout_marginEnd="@dimen/dp_50"
+                        android:layout_width="match_parent"
+                        android:textColor="@color/white"
+                        android:textSize="@dimen/sp_20"
+                        android:layout_marginBottom="@dimen/dp_20"
+                        android:textStyle="bold"
+                        android:gravity="center"
+                        android:text="@string/save"
+                        android:layout_height="@dimen/dp_55">
+
+                    </TextView>
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/dp_20"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60">
+
+            <ImageView
+                android:id="@+id/img"
+                android:layout_width="@dimen/dp_35"
+                android:layout_height="@dimen/dp_35"
+                android:layout_centerVertical="true"
+                android:src="@drawable/soup_icon">
+
+            </ImageView>
+
+
+            <TextView
+                android:id="@+id/txtHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:layout_marginStart="@dimen/dp_5"
+                android:layout_marginEnd="@dimen/dp_5"
+                android:layout_toStartOf="@+id/imgClose"
+                android:layout_toEndOf="@+id/img"
+                android:fontFamily="@font/inter_bold"
+                android:text="Downtown Food Bank"
+                android:textColor="@color/black"
+                android:textSize="@dimen/sp_16">
+
+            </TextView>
+
+
+            <ImageView
+                android:id="@+id/imgClose"
+
+                android:layout_width="@dimen/dp_40"
+                android:layout_height="@dimen/dp_40"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/close_new_icon">
+
+            </ImageView>
+        </RelativeLayout>
+
+        <fragment
+            android:id="@+id/detailMap"
+
+            android:name="com.google.android.gms.maps.SupportMapFragment"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_400" />
+
+        <TextView
+            android:id="@+id/txtAddress"
+
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_20"
+            android:fontFamily="@font/inter_bold"
+
+            android:text="123XYZ Street "
+            android:textColor="@color/main_color"
+            android:textSize="@dimen/sp_15">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/txtTitel"
+            android:layout_width="match_parent"
+
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dp_5"
+
+            android:fontFamily="@font/inter_bold"
+            android:text="Downtown Food Bank"
+            android:textColor="@color/black"
+            android:textSize="@dimen/sp_14">
+
+        </TextView>
+
+        <TextView
+            android:id="@+id/txtGetDirection"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/dp_60"
+            android:layout_marginStart="@dimen/dp_30"
+            android:layout_marginTop="@dimen/dp_70"
+            android:layout_marginEnd="@dimen/dp_30"
+            android:layout_marginBottom="@dimen/dp_30"
+            android:background="@drawable/button_bg"
+            android:gravity="center"
+            android:text="Get Directions"
+            android:textColor="@color/white"
+            android:textSize="@dimen/sp_20"
+            android:textStyle="bold">
+
+        </TextView>
+
+    </LinearLayout>
+
+
+</LinearLayout>
